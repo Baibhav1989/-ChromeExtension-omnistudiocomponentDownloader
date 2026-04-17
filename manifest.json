@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "OmniStudio Component IDX Downloader",
+  "description": "Extract OmniStudio component definitions from the current page and download them in IDX format.",
+  "version": "1.0.0",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "downloads"
+  ],
+  "action": {
+    "default_title": "OmniStudio IDX Downloader",
+    "default_popup": "popup.html"
+  }
+}

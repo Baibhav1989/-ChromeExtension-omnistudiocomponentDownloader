@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>OmniStudio IDX Downloader</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main class="app">
+      <h1>OmniStudio IDX Downloader</h1>
+
+      <section class="card">
+        <p class="label">Current tab</p>
+        <p id="tab-url" class="mono" title="Active tab URL">Detecting active tab...</p>
+        <button id="detect-btn" type="button">Auto-detect Component</button>
+      </section>
+
+      <section class="card">
+        <label for="component-name">Component name</label>
+        <input id="component-name" type="text" placeholder="Example: OrderCapture" />
+
+        <label for="component-type">Component type</label>
+        <select id="component-type">
+          <option value="OmniScript">OmniScript</option>
+          <option value="FlexCard">FlexCard</option>
+          <option value="IntegrationProcedure">IntegrationProcedure</option>
+          <option value="DataRaptor">DataRaptor</option>
+          <option value="Unknown" selected>Unknown</option>
+        </select>
+
+        <div class="row">
+          <div>
+            <label for="component-namespace">Namespace</label>
+            <input id="component-namespace" type="text" placeholder="vlocity_ins" />
+          </div>
+          <div>
+            <label for="component-version">Version</label>
+            <input id="component-version" type="text" placeholder="1" />
+          </div>
+        </div>
+
+        <label for="component-json">Component JSON definition</label>
+        <textarea
+          id="component-json"
+          rows="12"
+          placeholder="Auto-detect from page or paste JSON definition here"
+        ></textarea>
+      </section>
+
+      <section class="card actions">
+        <button id="download-btn" type="button">Download .idx File</button>
+        <p id="status" class="status info">Ready.</p>
+      </section>
+    </main>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
